@@ -3,3 +3,7 @@
 * tideways https://tideways.io/
 * z-ray http://www.zend.com/en/products/server/z-ray
 
+# PHP7 チェックツール
+* PHP7cc https://github.com/sstalle/php7cc
+* PHP7-checker https://github.com/jolicode/php7-checker
+

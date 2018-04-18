@@ -7,3 +7,6 @@
 * PHP7cc https://github.com/sstalle/php7cc
 * PHP7-checker https://github.com/jolicode/php7-checker
 
+# スマホ通信キャプチャ
+* mitmproxy https://qiita.com/hkurokawa/items/9034274cc1b9e1405c68
+

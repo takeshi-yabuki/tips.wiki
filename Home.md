@@ -10,3 +10,7 @@
 # スマホ通信キャプチャ
 * mitmproxy https://qiita.com/hkurokawa/items/9034274cc1b9e1405c68
 
+# face detect
+* BRF https://www.beyond-reality-face.com/overview
+* skybiometry https://skybiometry.com/
+

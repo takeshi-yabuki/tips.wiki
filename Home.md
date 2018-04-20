@@ -13,4 +13,5 @@
 # face detect
 * BRF https://www.beyond-reality-face.com/overview
 * skybiometry https://skybiometry.com/
+* kairos https://www.kairos.com/
 

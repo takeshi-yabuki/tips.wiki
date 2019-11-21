@@ -15,3 +15,8 @@
 * skybiometry https://skybiometry.com/
 * kairos https://www.kairos.com/
 
+# 画像加工
+https://qiita.com/uosansatox/items/4fa34e1d8d95d8783536
+https://qiita.com/taka_baya/items/453e429b466ffaa702c9
+
+
